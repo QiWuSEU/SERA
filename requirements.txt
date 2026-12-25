@@ -1,0 +1,6 @@
+numpy==2.2.6
+scipy==1.15.3
+torch==2.11.0
+gpytorch==1.15.2
+botorch==0.16.1
+pywin32==311; sys_platform == "win32"
